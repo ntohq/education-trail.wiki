@@ -34,4 +34,5 @@ NodeJs *(TLS)*
 ## Git 
 > #### Branch Hierarchy
 Issues -> Branches -> Pull Request -> Production
-1. All sub-branches being pulled into production must pass all development checks and need to be mashed and pushed. Not pulled.
+1. All branches being pulled into production *(main)* must pass all development checks and need to be mashed and pushed. Not pulled.
+2. All Branches should be used to add/create components of the projects or to solve bugs, etc...
