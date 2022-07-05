@@ -4,7 +4,7 @@ Visual Studio Code
 >> * Nuxt/Vue
 >> * JSON
 
-Github Desktop
+[Github Desktop](https://desktop.github.com/)
 
 NodeJs *(TLS)*
 
