@@ -1,0 +1,37 @@
+## Setup Requirements
+Visual Studio Code
+> Extensions:
+>> * Nuxt/Vue
+>> * JSON
+
+Github Desktop
+
+NodeJs *(TLS)*
+
+[Yarn](https://yarnpkg.com/getting-started)
+
+
+## Security
+1. All API keys must be store locally in .env file and the .env file must be ignored when committing to a branch
+2. All API keys must be requested for use
+3. All MongoDB modifications must be planned and approved *(via team meeting)*
+4. All production commits must be approved and pass development checks
+
+## Tutorials & Documentation
+* NUXT2 *(frontend)*: 
+> * [Documentaion](https://nuxtjs.org/docs/get-started/)
+> * [Nuxt JS Crash Course](https://www.youtube.com/watch?v=ltzlhAxJr74)
+* Yarn *(package manager)*:
+> * [Documentation](https://yarnpkg.com/getting-started)
+* Axios
+> * [Documentation](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjlhI6Q5-L4AhWIM1kFHSsRAFUQFnoECA0QAQ&url=https%3A%2F%2Faxios-http.com%2Fdocs%2Fintro&usg=AOvVaw2PvxnspIDjCBDuIKnZiFWo) 
+* MongoDB
+> * [Documentation](https://www.mongodb.com/docs/)
+* ExpressJs
+> * [Documentation](https://expressjs.com/)
+
+
+## Git 
+> #### Branch Hierarchy
+Issues -> Branches -> Pull Request -> Production
+1. All sub-branches being pulled into production must pass all development checks and need to be mashed and pushed. Not pulled.
