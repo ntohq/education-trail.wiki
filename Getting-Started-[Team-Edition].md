@@ -10,6 +10,8 @@ NodeJs *(TLS)*
 
 [Yarn](https://yarnpkg.com/getting-started)
 
+Slack for Desktop and (optional) Phone 
+> [Download (Windows)](https://slack.com/downloads/windows)
 
 ## Security
 1. All API keys must be stored locally in the .env file and the .env file must be ignored when committing to a branch
