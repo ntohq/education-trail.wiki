@@ -29,9 +29,9 @@ NodeJs *(TLS)*
 * NUXT2 *(frontend)*: 
 > * [Documentaion](https://nuxtjs.org/docs/get-started/)
 > * [Nuxt JS Crash Course](https://www.youtube.com/watch?v=ltzlhAxJr74)
-* Yarn *(package manager)*:
 * SCSS
 > * [Documentation](https://sass-lang.com/documentation/syntax)
+* Yarn *(package manager)*:
 > * [Documentation](https://yarnpkg.com/getting-started)
 
 
