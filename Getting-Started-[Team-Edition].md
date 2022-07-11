@@ -43,3 +43,8 @@ Slack for Desktop and (optional) Phone
 Issues -> Branches -> Pull Request -> Production
 1. All branches being pulled into production *(main)* must pass all development checks and need to be mashed and pushed and not pulled.
 2. All Branches should be used to add/create components of the projects or to solve bugs, etc...
+
+> #### Making Changes
+1. Before making changes (commitng) always Fetch the Origing then review your code and push.
+2. Create a pull request when you have finished a branch
+3. All pull request must be approved by both [@wesdevpro](https://github.com/wesdevpro) and [@dansmalr1527](https://github.com/dansmalr1527)
