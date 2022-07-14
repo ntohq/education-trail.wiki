@@ -27,6 +27,8 @@ Slack for Desktop and (optional) Phone
 * ExpressJs
 > * [Documentation](https://expressjs.com/)
 * MongoDB
+* MDI (Material Design Icons)
+> * [Documentation & Icon Look Up](https://materialdesignicons.com/)
 > * [Documentation](https://www.mongodb.com/docs/)
 * NUXT2 *(frontend)*: 
 > * [Documentaion](https://nuxtjs.org/docs/get-started/)
