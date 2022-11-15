@@ -23,9 +23,11 @@ Slack for Desktop and (optional) Phone
 * Axios
 > * [Documentation](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjlhI6Q5-L4AhWIM1kFHSsRAFUQFnoECA0QAQ&url=https%3A%2F%2Faxios-http.com%2Fdocs%2Fintro&usg=AOvVaw2PvxnspIDjCBDuIKnZiFWo) 
 * Bulma
-> * [Documentation](https://bulma.io/documentation/
+> * [Documentation](https://bulma.io/documentation/)
 * ExpressJs
 > * [Documentation](https://expressjs.com/)
+* Oruga UI
+> * [Documentation](https://oruga.io/documentation/)
 * MDI (Material Design Icons)
 > * [Documentation & Icon Look Up](https://materialdesignicons.com/)
 * MongoDB
