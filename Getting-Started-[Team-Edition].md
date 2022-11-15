@@ -40,13 +40,16 @@ Slack for Desktop and (optional) Phone
 
 
 
-## Git 
+## Git _(Github Desktop, Github.com)_
 > #### Branch Hierarchy
 Issues -> Branches -> Pull Request -> Production
 1. All branches being pulled into production *(main)* must pass all development checks and need to be mashed and pushed and not pulled.
-2. All Branches should be used to add/create components of the projects or to solve bugs, etc...
+2. Any minor changes may be made directly to the **dev** _(development)_ branch.
+3. All **major** changes, such as a new requested feature, must have their own branch.
+> a. These branches must be compatible with the three main branches of the education trail repo: **dev**, **nuxt3**, and **main**.
+4. ### _The following branches may not be deleted **dev**, **nuxt3**, and **main**_
 
 > #### Making Changes
-1. Before making changes (commitng) always Fetch the Origing then review your code and push.
+1. Before making changes (committing) always Fetch the Origin then **review** your code and push.
 2. Create a pull request when you have finished a branch
-3. All pull request must be approved by both [@wesdevpro](https://github.com/wesdevpro) and [@dansmalr1527](https://github.com/dansmalr1527) and each pull request must pass an env check from netlify and or heroku
+3. All pull requests must be approved by both [@wesdevpro](https://github.com/wesdevpro) and [@dansmalr1527](https://github.com/dansmalr1527) and each pull request must pass an env check from Netlify and or Heroku
