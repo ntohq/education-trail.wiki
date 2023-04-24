@@ -45,11 +45,12 @@ Slack for Desktop and (optional) Phone
 ## Git _(Github Desktop, Github.com)_
 > #### Branch Hierarchy
 Issues -> Branches -> Pull Request -> Production
-1. All branches being pulled into production *(main)* must pass all development checks and need to be mashed and pushed and not pulled.
-2. Any minor changes may be made directly to the **dev** _(development)_ branch.
-3. All **major** changes, such as a new requested feature, must have their own branch.
+1. All branches must be first pulled into the development branch and then tested thoroughly on the development server.
+2. After a change to the development branch has been thoroughly tested, a PR(pull request) may then be created to pull into the main branch.
+3. Any minor changes may be made directly to the **dev** _(development)_ branch.
+4. All **major** changes, such as a new requested feature, must have their own branch.
 > a. These branches must be compatible with the three main branches of the education trail repo: **dev**, **nuxt3**, and **main**.
-4. ### _The following branches may not be deleted **dev**, **nuxt3**, and **main**_
+5. ### _The following branches may not be deleted **dev**, **nuxt3**, and **main**_
 
 > #### Making Changes
 1. Before making changes (committing) always Fetch the Origin then **review** your code and push.
